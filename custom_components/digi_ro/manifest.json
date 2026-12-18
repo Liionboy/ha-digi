@@ -1,7 +1,7 @@
 {
   "domain": "digi_ro",
   "name": "Digi România",
-  "version": "0.1.21",
+  "version": "0.1.22",
   "documentation": "https://www.digi.ro",
   "homeassistant": "2024.4.0",
   "requirements": [],

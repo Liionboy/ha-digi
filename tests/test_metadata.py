@@ -9,7 +9,7 @@ COMPONENT = ROOT / "custom_components" / "digi_ro"
 
 def test_release_manifest():
     manifest = json.loads((COMPONENT / "manifest.json").read_text())
-    assert manifest["version"] == "0.1.21"
+    assert manifest["version"] == "0.1.22"
     assert manifest["homeassistant"] == "2024.4.0"
     assert manifest["domain"] == "digi_ro" and manifest["config_flow"] is True
     assert json.loads((ROOT / "hacs.json").read_text())["content_in_root"] is False
